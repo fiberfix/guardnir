@@ -1,10 +1,10 @@
 {
-  "version": "0.12.1",
-  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.12.1/Guardnir-Setup-0.12.1.exe",
-  "sha256": "1091a251b69f9ca137ead326de2e611dd369d41ab9e75a2586a1fe80cb24d13f",
-  "size": 80455571,
+  "version": "0.12.2",
+  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.12.2/Guardnir-Setup-0.12.2.exe",
+  "sha256": "d498353829ece2ef0d662b65c37c72e2ca64a1958b6c38a8abb79aeaa236beb9",
+  "size": 80459295,
   "notes": [
-    "ההתקנה היא עכשיו לכל המשתמשים, בתיקיית Program Files (אפשר לבחור גם התקנה למשתמש אחד)"
+    "באשף ההתקנה אפשר לבחור אם ליצור קיצור דרך בתפריט התחל ובשולחן העבודה"
   ],
   "published": "2026-12-07"
 }
