@@ -1,11 +1,11 @@
 {
-  "version": "0.12.6",
-  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.12.6/Guardnir-Setup-0.12.6.exe",
-  "sha256": "958ef179f8ba2c46bba07d9c22b9a15d673a2561e7915887204bd0d013f33fd1",
-  "size": 80467679,
+  "version": "0.12.7",
+  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.12.7/Guardnir-Setup-0.12.7.exe",
+  "sha256": "b35ec347a960590917d54d9f618bda7e0925eabc6cade17cf0adda1818f80352",
+  "size": 80462367,
   "notes": [
-    "מסך מלא ממלא עכשיו את כל המסך בלי פסים שחורים ובלי לחתוך את התמונה - שם המצלמה והשעה נראים במלואם",
-    "כפתור מזעור התפריט עבר לשורת כלים מתחת ללוגו, יחד עם כפתורי ערכה בהירה / כהה"
+    "חלון הורדת העדכון עוצב מחדש: פס התקדמות דק, אחוזים וכמה כבר ירד",
+    "כפתורי ערכה בהירה / כהה עברו לתחתית התפריט"
   ],
   "published": "2026-12-07"
 }
