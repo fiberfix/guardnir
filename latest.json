@@ -1,10 +1,11 @@
 {
-  "version": "0.12.2",
-  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.12.2/Guardnir-Setup-0.12.2.exe",
-  "sha256": "d498353829ece2ef0d662b65c37c72e2ca64a1958b6c38a8abb79aeaa236beb9",
-  "size": 80459295,
+  "version": "0.12.3",
+  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.12.3/Guardnir-Setup-0.12.3.exe",
+  "sha256": "eea5f532c6d583f5793060bae53587686d497a0efdc996d44dc7fba81ca594c9",
+  "size": 80469281,
   "notes": [
-    "באשף ההתקנה אפשר לבחור אם ליצור קיצור דרך בתפריט התחל ובשולחן העבודה"
+    "מסך הפתיחה של ההגדרה הראשונה עוצב מחדש: כרטיס לסריקה אוטומטית וכרטיס להוספה ידנית",
+    "מחוון שלבים בכותרת של אשף צירוף המכשיר"
   ],
   "published": "2026-12-07"
 }
