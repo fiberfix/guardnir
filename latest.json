@@ -1,11 +1,11 @@
 {
-  "version": "0.12.3",
-  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.12.3/Guardnir-Setup-0.12.3.exe",
-  "sha256": "eea5f532c6d583f5793060bae53587686d497a0efdc996d44dc7fba81ca594c9",
-  "size": 80469281,
+  "version": "0.12.4",
+  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.12.4/Guardnir-Setup-0.12.4.exe",
+  "sha256": "305ce3d75d8ff48bda38ceae88e02ea2f9bd0eb8513c5bc9775b724593bf5622",
+  "size": 80468207,
   "notes": [
-    "מסך הפתיחה של ההגדרה הראשונה עוצב מחדש: כרטיס לסריקה אוטומטית וכרטיס להוספה ידנית",
-    "מחוון שלבים בכותרת של אשף צירוף המכשיר"
+    "כל מסכי אשף צירוף המכשיר עוצבו מחדש באותו קו של מסך הפתיחה: חיפוש, פרטי המכשיר, בחירת מצלמות וסיום",
+    "תוצאת בדיקת החיבור מוצגת בפס ברור (ירוק / אדום)"
   ],
   "published": "2026-12-07"
 }
