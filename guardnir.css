@@ -141,3 +141,13 @@ html[data-theme="light"] .g-card:hover{box-shadow:0 16px 36px -24px rgba(20,20,4
 footer{background:transparent;border-top:1px solid var(--g-line);color:var(--g-muted);position:relative;z-index:1}
 footer a{color:var(--g-accent)}
 html[data-theme="light"] footer{background:transparent;color:var(--g-muted)}
+
+/* ── דף "ההורדה מתחילה" ── */
+.g-dl{max-width:720px;margin:0 auto;padding:168px 24px 10px;text-align:center;background:transparent}
+.g-dl-ic{width:76px;height:76px;border-radius:22px;box-shadow:0 18px 50px -18px var(--g-accent)}
+.g-dl h1{font-family:'Heebo','Segoe UI',sans-serif;font-weight:800;font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:-.03em;line-height:1.2;color:var(--g-text);margin:22px 0 10px;text-shadow:none}
+.g-dl .g-sub{margin:0 auto}
+.g-dl-retry{margin-top:20px;font-size:14.5px;color:var(--g-soft)}
+.g-dl-retry a{color:var(--g-accent);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.g-dl-actions{justify-content:center;margin-top:30px}
+@media (max-width:640px){ .g-dl{padding-top:118px} }
