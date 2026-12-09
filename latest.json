@@ -1,11 +1,10 @@
 {
-  "version": "0.17.2",
-  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.17.2/Guardnir-Setup-0.17.2.exe",
-  "sha256": "84e5b0e50eefbc50a9422e04711deb8b8d701460c467a13731326399edf5ae1b",
-  "size": 84156054,
+  "version": "0.17.3",
+  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.17.3/Guardnir-Setup-0.17.3.exe",
+  "sha256": "152b431e2fee214f0a322b6d331abdc2ae3d30885e5ef2103dab55f83c0abcc8",
+  "size": 84159911,
   "notes": [
-    "חלון \"התוכנה נפתחת…\" מופיע מיד בלחיצה על התוכנה, עד שהיא מוכנה",
-    "תיקון: כמה לחיצות על הסמל בזמן הפתיחה פתחו כמה עותקים של Guardnir – עכשיו נפתח רק עותק אחד"
+    "התראה קולית: בבחירת \"להשמיע דרך\" רואים לאיזה התקן Windows מנגן עכשיו – כדי לזהות מיד כשההתראה הולכת לאוזניות או למתאם USB במקום לרמקולים"
   ],
-  "published": "2026-12-08"
+  "published": "2026-12-09"
 }
