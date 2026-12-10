@@ -1,10 +1,10 @@
 {
-  "version": "0.18.4",
-  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.18.4/Guardnir-Setup-0.18.4.exe",
-  "sha256": "40038e041e8c4a6960d859e9e2e84ac5eae3d176f582c1b3b599dc2594a7adee",
-  "size": 84169040,
+  "version": "0.18.5",
+  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.18.5/Guardnir-Setup-0.18.5.exe",
+  "sha256": "f933a8b8acb166f45fe78929edab5ea24dfb76b65a8b800798ce3a568d60368f",
+  "size": 84167072,
   "notes": [
-    "תיקון: במחשב חלש שלא עומד בזרם באיכות המלאה (למשל במסך מלא) התמונה כבר לא קופצת כל כמה שניות – התוכנה עוברת לבד לזרם הרגיל, שזורם חלק, ומודיעה על כך. אחרי חצי שעה היא מנסה שוב את האיכות המלאה"
+    "בדיקת עדכונים כל 5 דקות (במקום כל 6 שעות) – גרסה חדשה מגיעה כמעט מיד"
   ],
   "published": "2026-12-10"
 }
