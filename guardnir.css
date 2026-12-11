@@ -151,3 +151,6 @@ html[data-theme="light"] footer{background:transparent;color:var(--g-muted)}
 .g-dl-retry a{color:var(--g-accent);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .g-dl-actions{justify-content:center;margin-top:30px}
 @media (max-width:640px){ .g-dl{padding-top:118px} }
+
+/* לוגו ניאון חדש (מצלמה + Guardnir): רחב יותר ועם הילה - קצת יותר גבוה מהלוגו הקודם */
+.navbar-logo img{height:50px!important}
