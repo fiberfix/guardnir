@@ -75,7 +75,7 @@
   <h1 data-i18n="d_h1">ההורדה מתחילה…</h1>
   <p class="g-sub" data-i18n="d_sub">Guardnir ל-Windows יורדת עכשיו למחשב שלכם.</p>
   <p class="g-meta"><span id="rowVer" hidden><span data-i18n="g_meta">גרסה</span> <bdi id="gVer" dir="ltr"></bdi></span><span id="rowSize" hidden> &nbsp;·&nbsp; <bdi id="gSize" dir="ltr"></bdi></span></p>
-  <p class="g-dl-retry"><span data-i18n="d_retry_a">ההורדה לא התחילה?</span> <a id="dlLink" href="https://github.com/fiberfix/guardnir/releases/latest" data-i18n="d_retry_b">לחצו כאן להורדה</a></p>
+  <p class="g-dl-retry"><span data-i18n="d_retry_a">ההורדה לא התחילה?</span> <a id="dlLink" href="https://github.com/fiberfix/guardnir/releases/latest/download/Guardnir-Setup.exe" data-i18n="d_retry_b">לחצו כאן להורדה</a></p>
 </section>
 
 <section class="g-wrap">
@@ -118,17 +118,16 @@ window.FAB_PAGE_T = {
 </script>
 <script src="shared.js?v=3"></script>
 <script>
-/* מתחיל את ההורדה של הגרסה האחרונה (מתוך latest.json). בלי JS או בלי רשת: הקישור "לחצו כאן" מוביל לדף הגרסאות. */
+/* מתחיל את ההורדה של הגרסה האחרונה. בלי JS: הקישור "לחצו כאן" מוריד את אותו קובץ. */
 (function(){
+  /* תמיד הגרסה האחרונה, בקובץ בשם קבוע שרק האתר מוריד - כך נספרות הורדות מהאתר בנפרד מעדכונים */
+  var SITE_DL = 'https://github.com/fiberfix/guardnir/releases/latest/download/Guardnir-Setup.exe';
+  setTimeout(function(){ window.location.href = SITE_DL; }, 900);
   fetch('latest.json', {cache:'no-cache'}).then(function(r){ return r.ok ? r.json() : null; }).then(function(f){
     if(!f || !f.version) return;
     document.getElementById('gVer').textContent = f.version;
     document.getElementById('rowVer').hidden = false;
     if(f.size){ document.getElementById('gSize').textContent = Math.round(f.size / 1048576) + ' MB'; document.getElementById('rowSize').hidden = false; }
-    if(/^https:\/\/github\.com\/fiberfix\/guardnir\/releases\/download\//.test(f.url || '')){
-      document.getElementById('dlLink').href = f.url;
-      setTimeout(function(){ window.location.href = f.url; }, 900);
-    }
   }).catch(function(){});
 })();
 </script>
