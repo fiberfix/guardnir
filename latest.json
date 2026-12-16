@@ -1,8 +1,8 @@
 {
-  "version": "0.27.0",
-  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.27.0/Guardnir-Setup-0.27.0.exe",
-  "sha256": "353ac0adf8ef4095cba0e27a6d9be93f2bf60a3489dd0edcd2cab23e6c6db072",
-  "size": 85352620,
+  "version": "0.28.0",
+  "url": "https://github.com/fiberfix/guardnir/releases/download/v0.28.0/Guardnir-Setup-0.28.0.exe",
+  "sha256": "97c2d86554b1c2b079cdaf596759329d83009dd57c15c641192a030da0c8c7ad",
+  "size": 85345901,
   "notes": [
     "תיקוני באגים ושיפורי יציבות",
     "שיפורים ותכונות חדשות"
