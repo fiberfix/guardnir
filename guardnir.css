@@ -1,7 +1,7 @@
 /* ─────────────────────────────────────────────────────────────────────────────
    Guardnir – עיצוב דף התוכנה, בשפה של התוכנה עצמה (ולא של אתר Fabnir):
    גרפיט ניטרלי + דגש אינדיגו, כותרות סקשן בתוך פס, מסגרות "זכוכית" שהאפקט שלהן
-   מופיע רק בריחוף, סמלים בגוון משלהם, ואיור של חלון התוכנה במקום רקע הנקודות.
+   מופיע רק בריחוף, סמלים בגוון משלהם, וצילומי מסך אמיתיים של התוכנה.
    הצבעים זהים לערכות "אפור פרמיום" / "לבן פרמיום" של התוכנה (camguard/style.py).
    ───────────────────────────────────────────────────────────────────────────── */
 :root{
@@ -51,7 +51,7 @@ html[data-theme="light"] .g-bg{background:
 .g-amber{--t:var(--t-amber)}.g-green{--t:var(--t-green)}.g-sky{--t:var(--t-sky)}
 
 /* ── פתיח: טקסט מצד אחד, חלון התוכנה מהצד השני ── */
-.g-hero{max-width:1160px;margin:0 auto;padding:158px 24px 34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:52px;align-items:center;background:transparent}
+.g-hero{max-width:1240px;margin:0 auto;padding:158px 24px 34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.38fr);gap:44px;align-items:center;background:transparent}
 .g-chip{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.2px;color:var(--g-accent);background:var(--g-sel);border:1px solid var(--g-sel-line);border-radius:999px;padding:4px 13px}
 .g-hero h1{font-family:'Heebo','Segoe UI',sans-serif;font-weight:800;font-size:clamp(2rem,4.1vw,3.05rem);line-height:1.16;letter-spacing:-.03em;color:var(--g-text);margin:18px 0 14px;text-shadow:none}
 .g-sub{font-size:1.06rem;color:var(--g-soft);max-width:520px;line-height:1.75}
@@ -64,28 +64,27 @@ html[data-theme="light"] .g-bg{background:
 .g-btn-main:hover{background:var(--g-accent-hover);border-color:transparent;transform:translateY(-1px)}
 .g-btn:focus-visible{outline:2px solid var(--g-accent);outline-offset:3px}
 
-/* ── איור של חלון התוכנה (CSS בלבד, בלי תמונות אמיתיות ממצלמה) ── */
-.g-app{display:flex;aspect-ratio:16/10;border-radius:16px;overflow:hidden;background:#141416;border:1px solid rgba(255,255,255,.13);
-  box-shadow:var(--g-shadow),0 0 0 1px rgba(0,0,0,.4),0 0 90px -30px rgba(139,143,252,.55)}
-.g-app-side{flex:0 0 9.5%;min-width:44px;background:#141416;border-inline-end:1px solid rgba(255,255,255,.07);display:flex;flex-direction:column;align-items:center;gap:9%;padding:7% 0}
-.g-app-logo{width:56%;aspect-ratio:1;border-radius:28%;background:linear-gradient(135deg,#3a3a40,#111113);border:1px solid rgba(255,255,255,.25);position:relative;margin-bottom:6%}
-.g-app-logo::after{content:"";position:absolute;inset:24%;border-radius:50%;border:2.5px solid #f2f2f4}
-.g-app-side i{width:56%;aspect-ratio:1;border-radius:26%;background:rgba(255,255,255,.06);border:1px solid transparent}
-.g-app-side i.on{background:rgba(139,143,252,.16);border-color:rgba(139,143,252,.55)}
-.g-app-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:9px;padding:11px;background:#0f0f11}
-.g-app-head{flex:0 0 13%;border-radius:10px;border:1px solid rgba(255,255,255,.07);background:linear-gradient(90deg,rgba(255,255,255,.085),rgba(255,255,255,.025));display:flex;align-items:center;justify-content:space-between;padding:0 3.2%}
-.g-app-head span{width:26%;height:26%;border-radius:99px;background:rgba(255,255,255,.34)}
-.g-app-head em{width:13%;height:44%;border-radius:99px;background:rgba(61,220,151,.16);border:1px solid rgba(61,220,151,.45);position:relative}
-.g-app-head em::after{content:"";position:absolute;top:18%;bottom:18%;inset-inline-end:8%;aspect-ratio:1;border-radius:50%;background:#3ddc97}
-.g-app-wall{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:2px;border-radius:9px;overflow:hidden;background:#050506}
-.g-tile{position:relative;display:block;overflow:hidden}
-.g-tile::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.022) 0 1px,transparent 1px 3px)}
-.g-tile b{position:absolute;top:8%;inset-inline-start:5%;width:7px;height:7px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 3px rgba(61,220,151,.22)}
-.g-tile u{position:absolute;top:8%;inset-inline-end:5%;width:7px;height:7px;border-radius:50%;background:#ff6676;box-shadow:0 0 0 3px rgba(255,102,118,.24)}
-.g-t1{background:radial-gradient(60% 70% at 72% 26%,rgba(255,206,140,.42),transparent 62%),linear-gradient(180deg,#2b2f38 0%,#14161b 62%,#0c0d10 100%)}
-.g-t2{background:radial-gradient(70% 60% at 24% 78%,rgba(120,168,255,.26),transparent 64%),linear-gradient(200deg,#252a36 0%,#151820 55%,#0b0c10 100%)}
-.g-t3{background:radial-gradient(64% 58% at 58% 70%,rgba(96,190,140,.24),transparent 66%),linear-gradient(170deg,#20282a 0%,#131819 58%,#0a0c0c 100%)}
-.g-t4{background:radial-gradient(58% 66% at 34% 30%,rgba(196,172,255,.24),transparent 62%),linear-gradient(190deg,#2a2832 0%,#17161c 56%,#0c0c10 100%)}
+/* ── צילומי מסך אמיתיים מהתוכנה (tools/render_site.py). כהה/בהיר לפי ערכת האתר ── */
+.g-only-light{display:none!important}
+html[data-theme="light"] .g-only-light{display:block!important}
+html[data-theme="light"] .g-only-dark{display:none!important}
+.g-shot{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--g-line-strong);box-shadow:var(--g-shadow)}
+.g-shot img{display:block;width:100%;height:auto}
+.g-hero-art{position:relative;min-width:0;padding-bottom:64px}
+.g-float{position:absolute;margin:0;bottom:0;inset-inline-end:-14px;width:min(41%,250px);filter:drop-shadow(0 22px 34px rgba(0,0,0,.5))}
+.g-float img,.g-login img{display:block;width:100%;height:auto}
+.g-view{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.5fr);gap:44px;align-items:center;margin:34px 0 58px}
+.g-view:nth-of-type(even){grid-template-columns:minmax(0,1.5fr) minmax(0,.82fr)}
+.g-view:nth-of-type(even) .g-view-text{order:2}
+.g-view h3{font-family:'Heebo','Segoe UI',sans-serif;font-size:1.5rem;font-weight:700;letter-spacing:-.02em;line-height:1.3;color:var(--g-text);margin:16px 0 8px}
+.g-view p{font-size:15.2px;color:var(--g-soft);line-height:1.75}
+.g-view ul{list-style:none;margin:16px 0 0;padding:0}
+.g-view li{position:relative;padding:7px 0;padding-inline-start:22px;font-size:14.4px;line-height:1.6;color:var(--g-soft)}
+.g-view li::before{content:"";position:absolute;inset-inline-start:2px;top:16px;width:7px;height:7px;border-radius:50%;background:var(--g-accent)}
+.g-view-note{font-size:13px;color:var(--g-muted);margin-top:-22px}
+.g-install{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:26px;align-items:center}
+.g-cards.g-steps{grid-template-columns:1fr}
+.g-login{margin:0;filter:drop-shadow(0 18px 34px rgba(0,0,0,.28))}
 
 /* ── סקשנים: כותרת בתוך פס, ומתחתיה כרטיסי זכוכית ── */
 .g-wrap{max-width:1160px;margin:0 auto;padding:6px 24px 84px;background:transparent}
@@ -119,10 +118,15 @@ html[data-theme="light"] .g-card:hover{box-shadow:0 16px 36px -24px rgba(20,20,4
 @media (max-width:980px){
   .g-hero{grid-template-columns:1fr;gap:34px;padding-top:128px}
   .g-hero-art{max-width:640px;width:100%;margin:0 auto}
+  .g-view,.g-view:nth-of-type(even){grid-template-columns:1fr;gap:22px;margin:26px 0 48px}
+  .g-view:nth-of-type(even) .g-view-text{order:0}
+  .g-install{grid-template-columns:1fr}
+  .g-login{max-width:400px;margin:0 auto}
   .g-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:640px){
   .g-hero{padding:112px 18px 24px}
+  .g-float{inset-inline-end:-4px;width:46%}
   .g-wrap{padding:0 18px 64px}
   .g-cards,.g-cards.g-two{grid-template-columns:1fr}
   .g-band{margin-top:44px}
@@ -154,3 +158,5 @@ html[data-theme="light"] footer{background:transparent;color:var(--g-muted)}
 
 /* לוגו ניאון חדש (מצלמה + Guardnir): רחב יותר ועם הילה - קצת יותר גבוה מהלוגו הקודם */
 .navbar-logo img{height:50px!important}
+
+.g-login-dl{max-width:380px;margin:34px auto 0}
