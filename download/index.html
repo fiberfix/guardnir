@@ -34,7 +34,7 @@
 })();
 </script>
 <link rel="stylesheet" href="site.css?v=2">
-<link rel="stylesheet" href="guardnir.css?v=4">
+<link rel="stylesheet" href="guardnir.css?v=5">
 </head>
 <body>
 <a href="#main-content" class="skip-link" data-i18n="skip">דלג לתוכן הראשי</a>
@@ -118,6 +118,15 @@ window.FAB_PAGE_T = {
 };
 </script>
 <script src="shared.js?v=3"></script>
+<script>
+/* צילום חלון ההתחברות לפי שפת הדף */
+(function(){
+  function shots(){ var en=document.documentElement.lang==='en';
+    document.querySelectorAll('img[src*="assets/shots/login"],img[src*="assets/shots/en/login"]').forEach(function(i){
+      i.setAttribute('src', i.getAttribute('src').replace(/assets\/shots\/(en\/)?/, 'assets/shots/'+(en?'en/':''))); }); }
+  shots(); new MutationObserver(shots).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})();
+</script>
 <script>
 /* מתחיל את ההורדה של הגרסה האחרונה. בלי JS: הקישור "לחצו כאן" מוריד את אותו קובץ. */
 (function(){
